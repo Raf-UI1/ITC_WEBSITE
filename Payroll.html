@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Management</title>
+</head>
+<body>
+    <h1>Payroll Management</h1>
+    <div>
+        <label>Employee Name: <input type="text" id="empName"></label><br>
+        <label>Days Worked: <input type="number" id="daysWorked"></label><br>
+        <label>Daily Rate: <input type="number" id="dailyRate"></label><br>
+        <label>Deduction Amount: <input type="number" id="deduction"></label><br>
+        <button id="addBtn">Add Employee</button>
+        <button id="deleteBtn">Delete Employee</button>
+    </div>
+    <table id="payrollTable" style="border-collapse: collapse; width: 100%;">
+        <thead>
+            <tr>
+                <th style="border: 1px solid black; padding: 8px;">No.</th>
+                <th style="border: 1px solid black; padding: 8px;">Employee Name</th>
+                <th style="border: 1px solid black; padding: 8px;">Days Worked</th>
+                <th style="border: 1px solid black; padding: 8px;">Daily Rate</th>
+                <th style="border: 1px solid black; padding: 8px;">Gross Pay</th>
+                <th style="border: 1px solid black; padding: 8px;">Deduction Amount</th>
+                <th style="border: 1px solid black; padding: 8px;">Net Pay</th>
+            </tr>
+        </thead>
+        <tbody id="payrollBody">
+        </tbody>
+    </table>
+
+    <div class="back-link">
+        <a href="index.html">Back to Home Page</a>
+    </div>
+
+    <script src="payroll.js"></script>
+</body>
+</html>
